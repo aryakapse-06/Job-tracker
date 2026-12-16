@@ -1,10 +1,10 @@
-const express = required ("express");
-const router = required.Router();
+const express = require("express");
+const router = express.Router();
 
 const{
     register,
     login
-}=required("../controllers/authController")
+}=require("../controllers/authController")
 
 router.post("/register",register);
 router.post("/login",login);
